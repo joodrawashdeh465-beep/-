@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بيت ليان | Layan Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f6f1;--card:#fff;--ink:#2f3a36;--muted:#75827c;--g:#5f8f7b;--g2:#dcebe3;--line:#e4eae6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a18;--card:#1e2723;--ink:#eef4f1;--muted:#a5b7ae;--g:#7fb59d;--g2:#2a3a33;--line:#2c3a34}}
+:root[data-theme="dark"]{--bg:#141a18;--card:#1e2723;--ink:#eef4f1;--muted:#a5b7ae;--g:#7fb59d;--g2:#2a3a33;--line:#2c3a34}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Tajawal',Tahoma,Arial,sans-serif;line-height:1.7}
+header{text-align:center;padding:42px 16px 30px;background:linear-gradient(160deg,var(--g2),var(--bg))}
+.logo{font-size:46px;font-weight:800;color:var(--g);line-height:1.2}
+.logo small{display:block;font-size:15px;color:var(--muted);font-weight:400;letter-spacing:4px}
+header p{margin:10px 0 18px;color:var(--muted)}
+.btn{display:inline-block;background:var(--g);color:#fff;text-decoration:none;border-radius:99px;padding:10px 26px;font-weight:700}
+section{max-width:980px;margin:0 auto;padding:22px 14px}
+h2{text-align:center;color:var(--g);margin:0 0 12px;font-size:24px}
+.about{text-align:center;color:var(--muted);max-width:560px;margin:0 auto}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}
+.feats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;font-size:14px}
+.feats b{display:block;font-size:26px}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+nav button{border:1px solid var(--g);background:transparent;color:var(--g);padding:7px 18px;border-radius:99px;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer}
+nav button.on{background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:72px}
+.tag{position:absolute;top:8px;right:8px;background:var(--g);color:#fff;font-size:11px;padding:2px 10px;border-radius:99px}
+.info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;flex:1}
+.info h3{margin:0;font-size:14px;line-height:1.5}
+.info span{font-size:12px;color:var(--muted);line-height:1.5}
+.price{font-size:21px;font-weight:800;color:var(--g);margin-top:auto;padding-top:4px}
+.price small{font-size:12px;font-weight:400}
+.order{display:block;text-align:center;background:var(--g);color:#fff;text-decoration:none;border-radius:12px;padding:8px;font-weight:700;font-size:14px;margin-top:6px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;counter-increment:s;font-size:14px}
+.steps div:before{content:counter(s);display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-left:8px}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:12px}
+footer{text-align:center;padding:26px 16px 34px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:var(--g);font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">بيت ليان<small>LAYAN HOME</small></div>
+  <p>كل اللي بيتك بحاجته.. بلمسة دافئة 🌿</p>
+  <a class="btn" href="#shop">تصفّحي المنتجات</a>
+</header>
+
+<section>
+  <h2>طلبات أمل</h2>
+  <p class="about">أهلاً فيكم في بيت ليان! عند أمل بتلاقوا كل أشياء الدار من أدوات مطبخ ومفارش وديكورات، قطع مختارة بعناية وبأسعار على قد الإيد، وبنوصلها لباب بيتك.</p>
+  <div class="feats">
+    <div><b>🏠</b>كل أشياء الدار</div>
+    <div><b>💸</b>أسعار مناسبة</div>
+    <div><b>🚚</b>توصيل لكل الأردن</div>
+    <div><b>💬</b>طلب سهل عبر واتساب</div>
+  </div>
+</section>
+
+<section id="shop">
+  <h2>منتجاتنا</h2>
+  <nav id="nav"></nav>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section>
+  <h2>كيف أطلب؟</h2>
+  <div class="steps">
+    <div>اختاري المنتج وانقري "اطلبي الآن"</div>
+    <div>بتفتح معك محادثة واتساب برسالة جاهزة، اكتبي الكمية وعنوانك</div>
+    <div>بنأكد الطلب معك ونرسله، والدفع عند الاستلام</div>
+  </div>
+  <p class="note">أجرة ومدة التوصيل بتتحدد حسب منطقتك. الأسعار بالدينار الأردني.</p>
+</section>
+
+<footer>
+  <div>للطلب والاستفسار: <a id="wa" href="#">واتساب</a> · <a id="ig" href="#">انستغرام</a></div>
+  <div style="margin-top:8px">© بيت ليان</div>
+</footer>
+
+<script>
+var PHONE="962790000000"; // غيّري الرقم لرقمك (بدون + وبدون صفر)
+var INSTA="layan.home";    // غيّري اسم حسابك على انستغرام
+var P=[
+{n:"طقم أكواب قهوة (6 قطع)",c:"kitchen",p:9.90,e:"☕",b:"#f3e3d3",t:"الأكثر طلباً",d:"سيراميك بتصميم عصري"},
+{n:"طقم أواني تقديم",c:"kitchen",p:14.50,e:"🍽️",b:"#e3ece7",d:"مناسب للضيافة والعزايم"},
+{n:"منظم مطبخ متعدد الاستخدام",c:"kitchen",p:6.50,e:"🧺",b:"#ece6d8",d:"ترتيب وتوفير مساحة"},
+{n:"إبريق شاي زجاج مع مصفاة",c:"kitchen",p:8.75,e:"🫖",b:"#e6e9f0",t:"جديد",d:"زجاج مقاوم للحرارة"},
+{n:"طقم مفرش سرير",c:"bedroom",p:24.90,e:"🛏️",b:"#e9e2ee",t:"الأكثر مبيعاً",d:"قطن ناعم، ألوان هادئة"},
+{n:"بطانية صوف ناعمة",c:"bedroom",p:17.90,e:"🧣",b:"#f1e1e1",d:"دافئة للشتاء"},
+{n:"وسادات ديكور (2 قطعة)",c:"bedroom",p:7.90,e:"🛋️",b:"#e4eaf0",d:"أغطية قابلة للغسل"},
+{n:"سجادة صغيرة للمدخل",c:"decor",p:12.50,e:"🟫",b:"#ece3d6",d:"قاعدة مانعة للانزلاق"},
+{n:"مزهرية سيراميك",c:"decor",p:9.50,e:"🏺",b:"#f0e8dc",t:"جديد",d:"لمسة جميلة للصالون"},
+{n:"شمعات معطرة (3 قطع)",c:"decor",p:6.90,e:"🕯️",b:"#f4ecd9",d:"روائح هادئة تدوم"},
+{n:"إضاءة ليد للديكور",c:"decor",p:5.75,e:"💡",b:"#f3efd2",d:"إضاءة دافئة للغرف"},
+{n:"إطار صور جداري",c:"decor",p:8.25,e:"🖼️",b:"#e5e9e1",d:"خشب بتصميم بسيط"}
+];
+var C={all:"الكل",kitchen:"المطبخ",bedroom:"غرف النوم",decor:"الديكور"};
+var cur="all";
+function show(){
+  document.getElementById("nav").innerHTML=Object.keys(C).map(function(k){return '<button class="'+(k==cur?"on":"")+'" data-k="'+k+'">'+C[k]+'</button>'}).join("");
+  document.getElementById("grid").innerHTML=P.filter(function(x){return cur=="all"||x.c==cur}).map(function(x){
+    var m=encodeURIComponent("مرحباً، بدي أطلب: "+x.n+" (السعر "+x.p.toFixed(2)+" د.أ)\nالكمية:\nالعنوان:");
+    return '<div class="card"><div class="pic" style="background:'+x.b+'">'+(x.t?'<div class="tag">'+x.t+'</div>':'')+x.e+'</div><div class="info"><h3>'+x.n+'</h3><span>'+x.d+'</span><div class="price">'+x.p.toFixed(2)+' <small>د.أ</small></div><a class="order" href="https://wa.me/'+PHONE+'?text='+m+'">اطلبي الآن</a></div></div>';
+  }).join("");
+}
+document.getElementById("nav").onclick=function(e){var k=e.target.getAttribute("data-k");if(k){cur=k;show()}};
+document.getElementById("wa").href="https://wa.me/"+PHONE;
+document.getElementById("ig").href="https://instagram.com/"+INSTA;
+show();
+</script>
+</body>
+</html>
